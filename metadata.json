@@ -1,0 +1,5 @@
+{
+  "name": "StreamFlix AI",
+  "description": "A next-gen streaming platform featuring Shorts, Trailers, and a Gemini-powered Admin CMS for automated content metadata.",
+  "requestFramePermissions": []
+}
